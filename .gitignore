@@ -22,3 +22,5 @@ figures/png/*
 !/outputs
 /outputs/*
 !outputs/README.md
+!outputs/location_map.png
+!outputs/location_map_labelled.png
